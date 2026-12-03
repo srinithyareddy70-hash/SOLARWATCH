@@ -105,7 +105,7 @@ Open it in your browser to explore SOLARWATCH.
 ![Analytics](screenshots/Analytics.png)
 
 ### 3. Space Weather Intelligence
-![Intelligence](screenshots/Intellignce.png)
+![Intelligence](screenshots/Intelligence.png)
 
 ### 4. Solar Flare and CME Correlation Insights
 ![Correlation Insights](screenshots/Correlation%20insight.png)
